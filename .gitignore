@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+serviceAccountKey.json
+**/serviceAccountKey.json
+
+# Google/Firebase credentials
+serviceAccountKey.json
+backend/services/auth/serviceAccountKey.json
+
+dist/
+build/
+*.log
